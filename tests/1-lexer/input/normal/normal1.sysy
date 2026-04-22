@@ -1,0 +1,15 @@
+int main(){
+    int w1w;
+    int _w_;
+    int _1w;
+    int int_;
+    int _1;
+    int a;
+    a=1;
+    a=1+1;
+    a=001234567;
+    a=0x061470;
+    a=0xABCDEF0;
+    a=0Xabcdef0;
+    return 0;
+}

@@ -1,0 +1,37 @@
+[
+{
+  "directory": "/home/ubuntu/tmp/compiler-labs/build/src/parser",
+  "command": "/usr/bin/clang-14  -I/usr/lib/llvm-14/include -I/home/ubuntu/tmp/compiler-labs/include -I/home/ubuntu/tmp/compiler-labs/include/common -I/home/ubuntu/tmp/compiler-labs -I/home/ubuntu/tmp/compiler-labs/build  -std=c99 -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/syntax.dir/syntax_analyzer.c.o -c /home/ubuntu/tmp/compiler-labs/build/src/parser/syntax_analyzer.c",
+  "file": "/home/ubuntu/tmp/compiler-labs/build/src/parser/syntax_analyzer.c"
+},
+{
+  "directory": "/home/ubuntu/tmp/compiler-labs/build/src/parser",
+  "command": "/usr/bin/clang-14  -I/usr/lib/llvm-14/include -I/home/ubuntu/tmp/compiler-labs/include -I/home/ubuntu/tmp/compiler-labs/include/common -I/home/ubuntu/tmp/compiler-labs -I/home/ubuntu/tmp/compiler-labs/build  -std=c99 -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/syntax.dir/lexical_analyzer.c.o -c /home/ubuntu/tmp/compiler-labs/build/src/parser/lexical_analyzer.c",
+  "file": "/home/ubuntu/tmp/compiler-labs/build/src/parser/lexical_analyzer.c"
+},
+{
+  "directory": "/home/ubuntu/tmp/compiler-labs/build/src/parser",
+  "command": "/usr/bin/clang-14  -I/usr/lib/llvm-14/include -I/home/ubuntu/tmp/compiler-labs/include -I/home/ubuntu/tmp/compiler-labs/include/common -I/home/ubuntu/tmp/compiler-labs -I/home/ubuntu/tmp/compiler-labs/build  -std=c99 -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/parser.dir/parser.c.o -c /home/ubuntu/tmp/compiler-labs/src/parser/parser.c",
+  "file": "/home/ubuntu/tmp/compiler-labs/src/parser/parser.c"
+},
+{
+  "directory": "/home/ubuntu/tmp/compiler-labs/build/src/parser",
+  "command": "/usr/bin/clang-14  -I/usr/lib/llvm-14/include -I/home/ubuntu/tmp/compiler-labs/include -I/home/ubuntu/tmp/compiler-labs/include/common -I/home/ubuntu/tmp/compiler-labs -I/home/ubuntu/tmp/compiler-labs/build  -std=c99 -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/lexer.dir/lexer.c.o -c /home/ubuntu/tmp/compiler-labs/src/parser/lexer.c",
+  "file": "/home/ubuntu/tmp/compiler-labs/src/parser/lexer.c"
+},
+{
+  "directory": "/home/ubuntu/tmp/compiler-labs/build/src/common",
+  "command": "/usr/bin/clang-14  -I/usr/lib/llvm-14/include -I/home/ubuntu/tmp/compiler-labs/include -I/home/ubuntu/tmp/compiler-labs/include/common -I/home/ubuntu/tmp/compiler-labs -I/home/ubuntu/tmp/compiler-labs/build  -std=c99 -g   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -o CMakeFiles/common.dir/parse_tree.c.o -c /home/ubuntu/tmp/compiler-labs/src/common/parse_tree.c",
+  "file": "/home/ubuntu/tmp/compiler-labs/src/common/parse_tree.c"
+},
+{
+  "directory": "/home/ubuntu/tmp/compiler-labs/build/src/common",
+  "command": "/usr/bin/clang++-14  -I/usr/lib/llvm-14/include -I/home/ubuntu/tmp/compiler-labs/include -I/home/ubuntu/tmp/compiler-labs/include/common -I/home/ubuntu/tmp/compiler-labs -I/home/ubuntu/tmp/compiler-labs/build  -O0 -Wall -g2 -ggdb   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -std=gnu++17 -o CMakeFiles/common.dir/ast.cpp.o -c /home/ubuntu/tmp/compiler-labs/src/common/ast.cpp",
+  "file": "/home/ubuntu/tmp/compiler-labs/src/common/ast.cpp"
+},
+{
+  "directory": "/home/ubuntu/tmp/compiler-labs/build/src/common",
+  "command": "/usr/bin/clang++-14  -I/usr/lib/llvm-14/include -I/home/ubuntu/tmp/compiler-labs/include -I/home/ubuntu/tmp/compiler-labs/include/common -I/home/ubuntu/tmp/compiler-labs -I/home/ubuntu/tmp/compiler-labs/build  -O0 -Wall -g2 -ggdb   -D_GNU_SOURCE -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -std=gnu++17 -o CMakeFiles/common.dir/logging.cpp.o -c /home/ubuntu/tmp/compiler-labs/src/common/logging.cpp",
+  "file": "/home/ubuntu/tmp/compiler-labs/src/common/logging.cpp"
+}
+]

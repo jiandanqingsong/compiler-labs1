@@ -1,0 +1,2 @@
+/usr/bin/llvm-ar-14 qc ../../libcommon.a CMakeFiles/common.dir/parse_tree.c.o CMakeFiles/common.dir/ast.cpp.o CMakeFiles/common.dir/logging.cpp.o
+/usr/bin/llvm-ranlib-14 ../../libcommon.a

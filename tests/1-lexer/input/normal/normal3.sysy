@@ -1,0 +1,6 @@
+int main()
+{
+   float i_1 = 1.005e-3;
+   /* this is remark*/
+   float _x2 = .8E04;
+}

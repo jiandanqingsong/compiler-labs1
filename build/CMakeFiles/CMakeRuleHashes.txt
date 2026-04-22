@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+637a4ba4434da83bd2bb7872331b97ea src/parser/lexical_analyzer.c
+4f04dbbcd3e303ba0a19ecbda14d7a9a src/parser/syntax_analyzer.c

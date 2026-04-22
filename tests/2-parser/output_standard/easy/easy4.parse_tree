@@ -1,0 +1,37 @@
+>--+ Program
+|  >--+ CompUnit
+|  |  >--+ CompUnit
+|  |  |  >--+ CompUnit
+|  |  |  |  >--+ Decl
+|  |  |  |  |  >--+ VarDecl
+|  |  |  |  |  |  >--+ BType
+|  |  |  |  |  |  |  >--* int
+|  |  |  |  |  |  >--+ VarDef
+|  |  |  |  |  |  |  >--* a
+|  |  |  |  |  |  |  >--+ ConstExpList
+|  |  |  |  |  |  |  |  >--* epsilon
+|  |  |  |  |  |  >--+ VarDeclList
+|  |  |  |  |  |  |  >--* epsilon
+|  |  |  |  |  |  >--* ;
+|  |  |  >--+ FuncDef
+|  |  |  |  >--+ BType
+|  |  |  |  |  >--* int
+|  |  |  |  >--* f
+|  |  |  |  >--* (
+|  |  |  |  >--* )
+|  |  |  |  >--+ Block
+|  |  |  |  |  >--* {
+|  |  |  |  |  >--+ BlockList
+|  |  |  |  |  |  >--* epsilon
+|  |  |  |  |  >--* }
+|  |  >--+ FuncDef
+|  |  |  >--+ BType
+|  |  |  |  >--* int
+|  |  |  >--* g
+|  |  |  >--* (
+|  |  |  >--* )
+|  |  |  >--+ Block
+|  |  |  |  >--* {
+|  |  |  |  >--+ BlockList
+|  |  |  |  |  >--* epsilon
+|  |  |  |  >--* }
